@@ -689,7 +689,7 @@
   <string name="intent_type_byte_header">字节</string>
   <string name="intent_type_char_array_example">逗号分隔的Java编程语言中有效字符列表。例如：a,b,c</string>
   <string name="intent_type_char_array_header">字符数组</string>
-  <string name="intent_type_char_example">Java编程语言中的有效字符。例如：'a'或'b'</string>
+  <string name="intent_type_char_example">Java编程语言中的有效字符。例如：a 或 b</string>
   <string name="intent_type_char_header">字符</string>
   <string name="intent_type_double_array_example">逗号分隔的Java编程语言中有效双精度列表。例如：1.0,3.234</string>
   <string name="intent_type_double_array_header">双精度数组</string>
